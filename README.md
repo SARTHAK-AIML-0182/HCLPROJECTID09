@@ -5,7 +5,7 @@
 
 ## Project Links
 
-- **GitHub Repository:** `[REPLACE_WITH_YOUR_GITHUB_REPO_URL]`
+- **GitHub Repository:** [https://github.com/TanishqueTyagiAIML3/Ruppe_Ledger-HCL_TECH.git](https://github.com/TanishqueTyagiAIML3/Ruppe_Ledger-HCL_TECH.git)
 - **Demo Video Walkthrough:** `[REPLACE_WITH_YOUR_DEMO_VIDEO_URL]`
 
 RupeeLedger is a complete, multi-stack Banking & Finance Data Analyst portfolio project that tracks personal INR (`₹`) expenses, reconciles real-world data-quality edge cases to `₹0.00` variance, audits monthly category budget breaches (`BREACHED >100%`, `NEAR_LIMIT 80–100%`, `WITHIN_BUDGET <80%`), and forecasts end-of-month spend via Ordinary Least Squares (OLS) linear regression.
