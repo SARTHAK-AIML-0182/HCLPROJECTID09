@@ -232,6 +232,6 @@ In addition to the 12-month warehouse dataset (`510` rows), RupeeLedger includes
 ### Companion Portfolio Documents
 - **Insights & Actionable Recommendations:** [`docs/INSIGHTS_SUMMARY.md`](INSIGHTS_SUMMARY.md)
 - **Data Quality & 12-Month Source Reconciliation:** [`docs/DATA_QUALITY_REPORT.md`](DATA_QUALITY_REPORT.md)
-- **Recorded Demo Video Walkthrough:** [`public/assets/aistudio/2026-12-12_21-42-30_977b0678.mp4`](../public/assets/aistudio/2026-12-12_21-42-30_977b0678.mp4)
+- **Recorded Demo Video Walkthrough:** [https://drive.google.com/drive/folders/18h9K4NZq2bP-kmEsjtjXF9OExF8NKDo4?usp=sharing](https://drive.google.com/drive/folders/18h9K4NZq2bP-kmEsjtjXF9OExF8NKDo4?usp=sharing)
 - **90–120s Demo Video Script & Walkthrough:** [`docs/DEMO_VIDEO_SCRIPT.md`](DEMO_VIDEO_SCRIPT.md)
 - **Oracle Verification & Parity Script:** [`oracle_sql/05_sample_reconciliation_and_breach_verify.sql`](../oracle_sql/05_sample_reconciliation_and_breach_verify.sql)
