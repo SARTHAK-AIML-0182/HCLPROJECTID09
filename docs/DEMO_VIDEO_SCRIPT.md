@@ -1,5 +1,6 @@
 # RupeeLedger — 90–120 Second Demo Video Script & Screen Walkthrough
 
+**Recorded Demo Video:** [`public/assets/aistudio/2026-12-12_21-42-30_977b0678.mp4`](../public/assets/aistudio/2026-12-12_21-42-30_977b0678.mp4)  
 **Target Duration:** `1:45` (105 seconds — comfortably inside the 90–120s window)  
 **Tone:** Crisp, data-driven, senior Banking & Finance Data Analyst presentation  
 **Setup Checklist Before Recording:**
