@@ -25,8 +25,8 @@ interface StarParticle {
 }
 
 const STAR_TINTS: Record<StarParticle['tint'], string> = {
-  emerald: '16, 185, 129',
-  sky: '56, 189, 248',
+  emerald: '37, 99, 235',
+  sky: '37, 99, 235',
   amber: '245, 158, 11',
   slate: '226, 232, 240',
 };
@@ -180,9 +180,9 @@ export const TechfestEntryPortal: React.FC<TechfestEntryPortalProps> = ({
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
 
       const hg = ctx.createLinearGradient(0, 0, width, 0);
-      hg.addColorStop(0, 'rgba(16, 185, 129, 0)');
-      hg.addColorStop(0.5, 'rgba(56, 189, 248, 0.38)');
-      hg.addColorStop(1, 'rgba(16, 185, 129, 0)');
+      hg.addColorStop(0, 'rgba(37, 99, 235, 0)');
+      hg.addColorStop(0.5, 'rgba(37, 99, 235, 0.24)');
+      hg.addColorStop(1, 'rgba(37, 99, 235, 0)');
       cachedHorizonGlow = hg;
     };
 
@@ -215,7 +215,7 @@ export const TechfestEntryPortal: React.FC<TechfestEntryPortalProps> = ({
       const targetSpeed = warpRef.current ? 66 : reducedMotion ? 0 : 5.4;
       speed += (targetSpeed - speed) * (warpRef.current ? 0.14 : 0.08) * dt;
 
-      ctx.fillStyle = warpRef.current ? 'rgba(4, 8, 18, 0.42)' : '#040812';
+      ctx.fillStyle = warpRef.current ? 'rgba(241, 245, 249, 0.82)' : '#F8FAFC';
       ctx.fillRect(0, 0, width, height);
 
       const cx = width * 0.5 + pointerRef.current.x * 46;
@@ -224,7 +224,7 @@ export const TechfestEntryPortal: React.FC<TechfestEntryPortalProps> = ({
 
       // Receding futuristic 3D perspective horizon grid (batched single paths)
       const gridAlpha = warpRef.current ? 0.34 : 0.2;
-      ctx.strokeStyle = `rgba(56, 189, 248, ${gridAlpha})`;
+      ctx.strokeStyle = `rgba(37, 99, 235, ${gridAlpha})`;
       ctx.lineWidth = 1;
 
       const numSpokes = 12;
@@ -367,7 +367,7 @@ export const TechfestEntryPortal: React.FC<TechfestEntryPortalProps> = ({
       {/* Subtle Vignette Frame for Contrast */}
       <div
         aria-hidden="true"
-        className="pointer-events-none fixed inset-0 bg-[radial-gradient(circle_at_center,transparent_28%,rgba(4,8,18,0.82)_100%)]"
+        className="pointer-events-none fixed inset-0 bg-[radial-gradient(circle_at_center,transparent_28%,rgba(15,23,42,0.08)_100%)]"
       />
 
       {/* Minimal Top Bar */}
@@ -425,7 +425,7 @@ export const TechfestEntryPortal: React.FC<TechfestEntryPortalProps> = ({
           {/* Ambient Core Halo (pure radial gradient, no heavy filter blur) */}
           <div
             aria-hidden="true"
-            className="animate-portal-breathe absolute -inset-4 rounded-full bg-[radial-gradient(circle,rgba(16,185,129,0.28)_0%,rgba(56,189,248,0.12)_42%,transparent_70%)]"
+            className="animate-portal-breathe absolute -inset-4 rounded-full bg-[radial-gradient(circle,rgba(37,99,235,0.20)_0%,rgba(59,130,246,0.12)_42%,transparent_70%)]"
           />
 
           {/* Precision Multi-Ring SVG Orbital Reticle */}
@@ -436,14 +436,14 @@ export const TechfestEntryPortal: React.FC<TechfestEntryPortalProps> = ({
           >
             <defs>
               <linearGradient id="portal-emerald-sky" x1="0%" y1="0%" x2="100%" y2="100%">
-                <stop offset="0%" stopColor="#10B981" />
-                <stop offset="50%" stopColor="#38BDF8" />
-                <stop offset="100%" stopColor="#10B981" stopOpacity="0.2" />
+                <stop offset="0%" stopColor="#3B82F6" />
+                <stop offset="50%" stopColor="#1D4ED8" />
+                <stop offset="100%" stopColor="#3B82F6" stopOpacity="0.2" />
               </linearGradient>
               <linearGradient id="portal-sky-amber" x1="100%" y1="0%" x2="0%" y2="100%">
-                <stop offset="0%" stopColor="#38BDF8" />
+                <stop offset="0%" stopColor="#1D4ED8" />
                 <stop offset="65%" stopColor="#F59E0B" stopOpacity="0.7" />
-                <stop offset="100%" stopColor="#38BDF8" stopOpacity="0.1" />
+                <stop offset="100%" stopColor="#1D4ED8" stopOpacity="0.1" />
               </linearGradient>
             </defs>
 
@@ -473,8 +473,8 @@ export const TechfestEntryPortal: React.FC<TechfestEntryPortalProps> = ({
                 strokeLinecap="round"
                 opacity="0.7"
               />
-              <circle cx="120" cy="12" r="3" fill="#34D399" />
-              <circle cx="120" cy="228" r="2.5" fill="#38BDF8" />
+              <circle cx="120" cy="12" r="3" fill="#2563EB" />
+              <circle cx="120" cy="228" r="2.5" fill="#1D4ED8" />
             </g>
 
             {/* Middle Segmented Arc Ring (Counter-Clockwise) */}
@@ -484,7 +484,7 @@ export const TechfestEntryPortal: React.FC<TechfestEntryPortalProps> = ({
                 cy="120"
                 r="86"
                 fill="none"
-                stroke="rgba(56, 189, 248, 0.22)"
+                stroke="rgba(37, 99, 235, 0.25)"
                 strokeWidth="1"
                 strokeDasharray="18 14 4 14"
               />
@@ -511,15 +511,15 @@ export const TechfestEntryPortal: React.FC<TechfestEntryPortalProps> = ({
                 cx="120"
                 cy="120"
                 r="62"
-                fill="rgba(15, 23, 42, 0.65)"
-                stroke="rgba(16, 185, 129, 0.45)"
+                fill="rgba(37, 99, 235, 0.08)"
+                stroke="rgba(37, 99, 235, 0.45)"
                 strokeWidth="1.25"
                 strokeDasharray="28 10"
               />
-              <line x1="120" y1="48" x2="120" y2="56" stroke="#38BDF8" strokeWidth="1.5" />
-              <line x1="120" y1="184" x2="120" y2="192" stroke="#38BDF8" strokeWidth="1.5" />
-              <line x1="48" y1="120" x2="56" y2="120" stroke="#10B981" strokeWidth="1.5" />
-              <line x1="184" y1="120" x2="192" y2="120" stroke="#10B981" strokeWidth="1.5" />
+              <line x1="120" y1="48" x2="120" y2="56" stroke="#1D4ED8" strokeWidth="1.5" />
+              <line x1="120" y1="184" x2="120" y2="192" stroke="#1D4ED8" strokeWidth="1.5" />
+              <line x1="48" y1="120" x2="56" y2="120" stroke="#3B82F6" strokeWidth="1.5" />
+              <line x1="184" y1="120" x2="192" y2="120" stroke="#3B82F6" strokeWidth="1.5" />
             </g>
 
             {/* Innermost Solid Core Disc */}
@@ -527,7 +527,7 @@ export const TechfestEntryPortal: React.FC<TechfestEntryPortalProps> = ({
               cx="120"
               cy="120"
               r="42"
-              fill="#091121"
+              fill="#EFF6FF"
               stroke="rgba(148, 163, 184, 0.28)"
               strokeWidth="1"
             />
@@ -536,7 +536,7 @@ export const TechfestEntryPortal: React.FC<TechfestEntryPortalProps> = ({
           {/* Center Rupee Glyph */}
           <span
             aria-hidden="true"
-            className="pointer-events-none absolute font-display text-4xl sm:text-5xl font-bold tracking-tight bg-gradient-to-b from-white via-emerald-200 to-sky-400 bg-clip-text text-transparent"
+            className="pointer-events-none absolute font-display text-4xl sm:text-5xl font-bold tracking-tight bg-gradient-to-b from-blue-900 via-blue-700 to-blue-500 bg-clip-text text-transparent"
           >
             ₹
           </span>
@@ -553,7 +553,7 @@ export const TechfestEntryPortal: React.FC<TechfestEntryPortalProps> = ({
 
         {/* Hero Wordmark */}
         <h1
-          className={`mt-3 font-display text-[clamp(2.5rem,6vw,4.5rem)] font-bold leading-[1.06] tracking-tight bg-gradient-to-b from-white via-slate-100 to-emerald-200 bg-clip-text text-transparent transition-all duration-700 delay-150 ease-[cubic-bezier(0.16,1,0.3,1)] ${
+          className={`mt-3 font-display text-[clamp(2.5rem,6vw,4.5rem)] font-bold leading-[1.06] tracking-tight bg-gradient-to-b from-blue-900 via-blue-700 to-blue-500 bg-clip-text text-transparent transition-all duration-700 delay-150 ease-[cubic-bezier(0.16,1,0.3,1)] ${
             isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'
           }`}
         >
@@ -579,7 +579,7 @@ export const TechfestEntryPortal: React.FC<TechfestEntryPortalProps> = ({
             type="button"
             data-testid="entry-enter-btn"
             onClick={() => triggerExit('dashboard')}
-            className="group relative inline-flex items-center gap-2.5 rounded-xl bg-emerald-500 px-7 py-3.5 text-sm font-semibold text-slate-950 shadow-[0_0_32px_rgba(16,185,129,0.34)] hover:bg-emerald-400 hover:shadow-[0_0_44px_rgba(16,185,129,0.52)] focus:outline-none focus:ring-2 focus:ring-emerald-300 focus:ring-offset-2 focus:ring-offset-[#040812] transition-all whitespace-nowrap cursor-pointer"
+            className="group relative inline-flex items-center gap-2.5 rounded-xl bg-emerald-500 px-7 py-3.5 text-sm font-semibold text-slate-950 shadow-[0_0_32px_rgba(37,99,235,0.18)] hover:bg-emerald-400 hover:shadow-[0_0_44px_rgba(37,99,235,0.24)] focus:outline-none focus:ring-2 focus:ring-emerald-300 focus:ring-offset-2 focus:ring-offset-white transition-all whitespace-nowrap cursor-pointer"
           >
             <span>Enter Dashboard</span>
             <ArrowRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-1" />

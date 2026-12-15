@@ -144,15 +144,15 @@ function ArchetypeEmblem({ archetype }: { archetype: CardArchetype }) {
           width="34"
           height="34"
           rx="10"
-          fill="#0F2942"
-          stroke="#38BDF8"
+          fill="#EFF6FF"
+          stroke="#2563EB"
           strokeWidth="2"
         />
         <path
           d="M20 10L29 14.5V21C29 26.2 25.1 29.8 20 31.5C14.9 29.8 11 26.2 11 21V14.5L20 10Z"
-          fill="#38BDF8"
+          fill="#2563EB"
           fillOpacity="0.22"
-          stroke="#38BDF8"
+          stroke="#2563EB"
           strokeWidth="1.8"
         />
         <path
@@ -629,7 +629,7 @@ export function BudgetBlitzGame({ onExit }: BudgetBlitzGameProps) {
       className="fixed inset-0 z-50 bg-[#07111A] text-slate-100 flex flex-col overflow-hidden select-none"
       style={{
         backgroundImage:
-          'radial-gradient(circle at 50% 18%, rgba(16, 185, 129, 0.14) 0%, rgba(7, 17, 26, 0) 56%), linear-gradient(180deg, #091724 0%, #050D15 100%)',
+          'radial-gradient(circle at 50% 18%, rgba(37, 99, 235, 0.08) 0%, rgba(248, 250, 252, 0) 56%), linear-gradient(180deg, #F8FAFC 0%, #EFF6FF 100%)',
       }}
     >
       {/* Subtle geometric vault grid background */}
@@ -647,7 +647,7 @@ export function BudgetBlitzGame({ onExit }: BudgetBlitzGameProps) {
             <path
               d="M 48 0 L 0 0 0 48"
               fill="none"
-              stroke="#38BDF8"
+              stroke="#2563EB"
               strokeWidth="1"
             />
           </pattern>
@@ -890,7 +890,7 @@ export function BudgetBlitzGame({ onExit }: BudgetBlitzGameProps) {
                 }}
               >
                 {/* Countdown Bar */}
-                <div className="h-1.5 w-full rounded-full bg-slate-900 overflow-hidden mb-5">
+                <div className="h-1.5 w-full rounded-full bg-slate-200 overflow-hidden mb-5">
                   <div
                     ref={timerBarRef}
                     className="h-full w-full origin-left bg-emerald-500"
@@ -925,7 +925,7 @@ export function BudgetBlitzGame({ onExit }: BudgetBlitzGameProps) {
                   {snapshot.activeCard.title}
                 </h2>
 
-                <div className="mt-3 text-4xl font-extrabold font-mono tabular-nums text-white">
+                <div className="mt-3 text-4xl font-extrabold font-mono tabular-nums text-slate-900">
                   {formatINR(snapshot.activeCard.amount)}
                 </div>
 

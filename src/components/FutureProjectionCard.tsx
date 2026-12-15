@@ -54,7 +54,7 @@ function ProjectionTooltip({
             <span className="text-slate-400">{entry.name}</span>
             <span
               className="font-mono tabular-nums font-semibold"
-              style={{ color: entry.color || '#F1F5F9' }}
+              style={{ color: entry.color || '#0F172A' }}
             >
               {formatINR(Number(entry.value ?? 0))}
             </span>
@@ -77,7 +77,7 @@ export function FutureProjectionCard({
       ? '#EF4444'
       : projection.status === 'near_limit'
       ? '#F59E0B'
-      : '#10B981';
+      : '#2563EB';
 
   const statusMeta =
     projection.status === 'over_budget'
@@ -253,20 +253,20 @@ export function FutureProjectionCard({
                 margin={{ top: 8, right: 12, left: 4, bottom: 0 }}
               >
                 <CartesianGrid
-                  stroke="#1E293B"
+                  stroke="#E2E8F0"
                   strokeDasharray="3 3"
                   vertical={false}
                 />
                 <XAxis
                   dataKey="label"
                   stroke="#64748B"
-                  tick={{ fill: '#94A3B8', fontSize: 11 }}
+                  tick={{ fill: '#64748B', fontSize: 11 }}
                   tickLine={false}
-                  axisLine={{ stroke: '#1E293B' }}
+                  axisLine={{ stroke: '#CBD5E1' }}
                 />
                 <YAxis
                   stroke="#64748B"
-                  tick={{ fill: '#94A3B8', fontSize: 11 }}
+                  tick={{ fill: '#64748B', fontSize: 11 }}
                   tickLine={false}
                   axisLine={false}
                   width={56}
@@ -286,7 +286,7 @@ export function FutureProjectionCard({
                 <Bar
                   dataKey="actualNet"
                   name="Actual Net Spend"
-                  fill="#475569"
+                  fill="#CBD5E1"
                   radius={[4, 4, 0, 0]}
                   maxBarSize={32}
                 />
@@ -311,11 +311,11 @@ export function FutureProjectionCard({
                   type="monotone"
                   dataKey="trendLine"
                   name="OLS Linear Trend"
-                  stroke="#38BDF8"
+                  stroke="#2563EB"
                   strokeWidth={2}
                   strokeDasharray="5 3"
-                  dot={{ r: 3, fill: '#38BDF8', strokeWidth: 0 }}
-                  activeDot={{ r: 5, fill: '#38BDF8' }}
+                  dot={{ r: 3, fill: '#2563EB', strokeWidth: 0 }}
+                  activeDot={{ r: 5, fill: '#2563EB' }}
                 />
               </ComposedChart>
             </ResponsiveContainer>

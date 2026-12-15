@@ -23,8 +23,8 @@ import {
 } from '../utils/analytics';
 
 const CATEGORY_PALETTE = [
-  '#38BDF8',
-  '#10B981',
+  '#2563EB',
+  '#3B82F6',
   '#F59E0B',
   '#A78BFA',
   '#FB7185',
@@ -202,22 +202,22 @@ export function OverviewCharts({
                 >
                   <defs>
                     <linearGradient id="netSpendFill" x1="0" y1="0" x2="0" y2="1">
-                      <stop offset="5%" stopColor="#38BDF8" stopOpacity={0.22} />
-                      <stop offset="95%" stopColor="#38BDF8" stopOpacity={0.01} />
+                      <stop offset="5%" stopColor="#2563EB" stopOpacity={0.22} />
+                      <stop offset="95%" stopColor="#2563EB" stopOpacity={0.01} />
                     </linearGradient>
                   </defs>
-                  <CartesianGrid stroke="#1E293B" strokeDasharray="3 3" vertical={false} />
+                  <CartesianGrid stroke="#E2E8F0" strokeDasharray="3 3" vertical={false} />
                   <XAxis
                     dataKey="label"
                     stroke="#64748B"
-                    tick={{ fill: '#94A3B8', fontSize: 11 }}
-                    axisLine={{ stroke: '#1E293B' }}
+                    tick={{ fill: '#64748B', fontSize: 11 }}
+                    axisLine={{ stroke: '#CBD5E1' }}
                     tickLine={false}
                     interval={0}
                   />
                   <YAxis
                     stroke="#64748B"
-                    tick={{ fill: '#94A3B8', fontSize: 11 }}
+                    tick={{ fill: '#64748B', fontSize: 11 }}
                     axisLine={false}
                     tickLine={false}
                     width={64}
@@ -237,10 +237,10 @@ export function OverviewCharts({
                   <Area
                     type="monotone"
                     dataKey="netSpend"
-                    stroke="#38BDF8"
+                    stroke="#2563EB"
                     strokeWidth={2.5}
                     fill="url(#netSpendFill)"
-                    activeDot={{ r: 5, fill: '#38BDF8', stroke: '#0B1120', strokeWidth: 2 }}
+                    activeDot={{ r: 5, fill: '#2563EB', stroke: '#FFFFFF', strokeWidth: 2 }}
                   />
                   <Line
                     type="monotone"
@@ -291,7 +291,7 @@ export function OverviewCharts({
                       innerRadius={40}
                       outerRadius={66}
                       paddingAngle={2}
-                      stroke="#111827"
+                      stroke="#FFFFFF"
                       strokeWidth={2}
                     >
                       {donutData.map((entry, idx) => (
@@ -406,12 +406,12 @@ export function OverviewCharts({
                 margin={{ top: 10, right: 16, left: 6, bottom: 20 }}
                 barGap={6}
               >
-                <CartesianGrid stroke="#1E293B" strokeDasharray="3 3" vertical={false} />
+                <CartesianGrid stroke="#E2E8F0" strokeDasharray="3 3" vertical={false} />
                 <XAxis
                   dataKey="category"
                   stroke="#64748B"
-                  tick={{ fill: '#94A3B8', fontSize: 11 }}
-                  axisLine={{ stroke: '#1E293B' }}
+                  tick={{ fill: '#64748B', fontSize: 11 }}
+                  axisLine={{ stroke: '#CBD5E1' }}
                   tickLine={false}
                   interval={0}
                   angle={-12}
@@ -420,7 +420,7 @@ export function OverviewCharts({
                 />
                 <YAxis
                   stroke="#64748B"
-                  tick={{ fill: '#94A3B8', fontSize: 11 }}
+                  tick={{ fill: '#64748B', fontSize: 11 }}
                   axisLine={false}
                   tickLine={false}
                   width={68}
@@ -428,8 +428,8 @@ export function OverviewCharts({
                     val >= 1000 ? `₹${Math.round(val / 1000)}k` : `₹${val}`
                   }
                 />
-                <Tooltip content={<CustomBudgetTooltip />} cursor={{ fill: '#1E293B', opacity: 0.45 }} />
-                <Bar dataKey="budget" name="Budget Limit" fill="#475569" radius={[4, 4, 0, 0]} maxBarSize={36} />
+                <Tooltip content={<CustomBudgetTooltip />} cursor={{ fill: '#E2E8F0', opacity: 0.55 }} />
+                <Bar dataKey="budget" name="Budget Limit" fill="#CBD5E1" radius={[4, 4, 0, 0]} maxBarSize={36} />
                 <Bar dataKey="netSpend" name="Actual Net Spend" radius={[4, 4, 0, 0]} maxBarSize={36}>
                   {categoryBreakdown.map((entry) => (
                     <Cell
